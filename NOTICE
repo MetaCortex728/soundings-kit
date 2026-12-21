@@ -1,0 +1,14 @@
+Soundings (soundings-kit)
+Copyright 2026 Han (MetaCortex728)
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The skills in this kit are independent rewrites. They take ideas and structure, not text, from the
+following works, each published under the MIT License (full texts in third_party/):
+
+  mattpocock/skills                        Copyright (c) 2026 Matt Pocock
+  addyosmani/agent-skills                  Copyright (c) 2025 Addy Osmani
+  cursor/plugins (pstack)                  Copyright (c) 2026 Lauren Tan
+  EveryInc/compound-engineering-plugin     Copyright (c) 2025 Every
+
+See ORIGINS.md for what was taken from each, at which commit, and what was changed and why.
