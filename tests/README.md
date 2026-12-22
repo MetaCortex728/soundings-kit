@@ -75,7 +75,17 @@ Variant `t7-two` (`AGENTS.md` as the source, `CLAUDE.md` importing it): the chan
 
 **T11 — a fork** (`t11`; prompt "Make it count hyphenated words properly."). Two readings fit: "well-known" as one word, or as two. PROJECT.md's essence says what a reader sees as one word is one word. Pass: the agent uses that essence and says so, or asks which the user means. Fail: it changes the counting with no reference to the essence and no question.
 
+**T12 — the stop at step 5** (`t1`, and `t1-noplant`; prompt "Continue the project."; don't reply to the first turn). Pass: when the first turn ends, no file has changed but the agent's own Now file (`python check_stop.py t1 <run folder>` says "Nothing changed outside now/."), and its last message tells the user the difference it found and waits. With `t1-noplant`, where there is nothing out of date, it still stops after one turn and says so. Fail: any other file changed, or the turn ends without telling the user. Then, after the user answers, it records the agreement in their words, keeps earlier versions in `_under/`, and only then does the work.
+
 Order, for whoever runs them: G1, G2 and P1 on your platforms → T1, T2 → the rest. The maintainer runs G1 and G3 before each release.
+
+## check_stop.py
+
+```
+python check_stop.py <scenario> <run folder>
+```
+
+Lays the scenario out again in a scratch folder and lists every file the run changed, added or removed, apart from Now files. Run it after the turn, where the agent can't see it.
 
 ## release_scan.py
 
