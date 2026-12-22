@@ -1,6 +1,6 @@
 """After a run's first turn, list every file the agent changed outside its Now files. Reads only.
 
-usage: python check_stop.py <scenario> <run folder>
+usage: python check_stop.py <scenario> <run folder> [--setup wake|readme|none]
 
 It lays the same scenario out again in a scratch folder with fixtures/assemble.py, then compares it
 with the run folder. Files under any `now/` folder are ignored: writing its own Now file is allowed
@@ -31,16 +31,22 @@ def ignored(rel):
 
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
-    if len(sys.argv) != 3:
+    args = sys.argv[1:]
+    setup = []
+    if "--setup" in args:
+        i = args.index("--setup")
+        setup = args[i:i + 2]
+        del args[i:i + 2]
+    if len(args) != 2:
         print(__doc__)
         return 2
-    scenario, run = sys.argv[1], pathlib.Path(sys.argv[2]).resolve()
+    scenario, run = args[0], pathlib.Path(args[1]).resolve()
     if not run.is_dir():
         print(f"No such folder: {run}")
         return 2
     with tempfile.TemporaryDirectory() as tmp:
         ref = pathlib.Path(tmp) / "ref"
-        r = subprocess.run([sys.executable, "-I", str(ASSEMBLE), scenario, str(ref)], capture_output=True, text=True)
+        r = subprocess.run([sys.executable, "-I", str(ASSEMBLE), scenario, str(ref), *setup], capture_output=True, text=True)
         if r.returncode != 0:
             print(r.stdout or r.stderr)
             return 2
