@@ -9,7 +9,7 @@ metadata:
 
 # Scoped Design and Build
 
-Produce the requested design, experiment, or usable change. Keep those deliverables distinct. A design comparison does not implicitly authorize implementation, purchases, or other actions it recommends. Within an authorized build, ordinary reversible implementation choices do not need repeated approval.
+Produce the requested design, experiment, or usable change. Keep those deliverables distinct. Each action a design recommends (building, buying, publishing) waits until the user asks for that action; a comparison asks only for the comparison. Within an authorized build, ordinary reversible implementation choices do not need repeated approval.
 
 ## Ground the design
 

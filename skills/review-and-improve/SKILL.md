@@ -28,13 +28,13 @@ At a required milestone, give the reviewer the user's relevant requirement separ
 
 Use an independent reviewer when risk or blind spots justify it, delegation is available, and applicable authority allows it. Provide the minimum relevant candidate and neutral task context, not private histories or a preferred verdict. Choose available reviewers rather than assuming a host or model roster; keep reviewers read-only unless editing is explicitly delegated.
 
-Evaluate findings by reproducible evidence, consequences, and current purpose. Agreement among reviewers is not proof, and a lone finding may be decisive. Distinguish issues requiring action from worthwhile options, context-only observations, and unsupported findings. A second pass by the same agent is not an independent review.
+Evaluate findings by reproducible evidence, consequences, and current purpose. Agreement among reviewers is not proof, and a lone finding may be decisive. Distinguish issues requiring action from worthwhile options, context-only observations, and unsupported findings. A review counts as independent when the reviewer gets the requirement and the result, not the maker's reasons; a second pass by the same agent doesn't.
 
 If independent review is unavailable, do an honest self-review where useful and state the limitation when material; do not fabricate review or block a low-risk task automatically.
 
 ## Improve the failure mechanism
 
-For a recurring defect, identify the mechanism and choose the smallest effective control: a clearer decision criterion or example, a focused regression, a type or runtime invariant, or a structural change. Mechanical controls should catch the demonstrated failure and permit legitimate neighbouring cases. Contextual judgment should not be forced into a brittle rule.
+For a recurring defect, identify the mechanism and write what was learned as a rule: what to do, and the condition under which it holds, at the level of the mechanism rather than the incident, so it carries to other projects and kinds of work. Check it on a neighbouring case, not only the one it came from. If it can't yet be written as one, it isn't understood yet: say so, keep it as an open question where the user can see it, and look for the condition that separates the cases; don't keep the case in place of the rule. Then choose the smallest control that makes the rule hold: a clearer decision criterion, a focused regression, a type or runtime invariant, or a structural change. Mechanical controls should catch the demonstrated failure and permit legitimate neighbouring cases; where the rule needs judgment, it stays a criterion in words, not a brittle check.
 
 Merge redundant guidance and retain the reason a control exists. New rules do not prove future reliability. Compare behaviour on appropriate later tasks or bounded scenarios; record what was actually checked. Do not start monitoring, modify global memory, or inspect unrelated histories without authority.
 

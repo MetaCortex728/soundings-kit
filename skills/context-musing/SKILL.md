@@ -56,7 +56,7 @@ Read the logbook's README first; it carries this order even where this skill isn
 - **1. Same session, after a compaction.** You can tell because this conversation, its summary included, shows you writing to a Now file in this logbook. Read WAKE.md, then the in-use part of INDEX.md, then your own Now file, found by its first line, not by a name in the summary; then only the records the next step needs.
 - **2. Brought in** (a new session, another platform or agent, or you can't tell). Don't open or list WAKE.md, INDEX.md, records/ or now/ until step 4:
   1. the person layer, found from PLACE.md's first line and read before anything else, the rest of PLACE.md included;
-  2. PROJECT.md and the artifacts it names, as claims to check; so is anything about the project (facts, decisions, plans) your instruction files already gave you;
+  2. PROJECT.md and the artifacts it names, as claims to check; so is anything about the project (facts, decisions, plans) your instruction files already gave you. Look fresh at what a source other than the records can show now; take from the user what only the user can decide, checking only that it still stands; leave the reasons behind past judgments for step 4;
   3. start your Now file and write 3–5 checks in it: "if the records say this, I was wrong". Choose the ones whose failure would change direction;
   4. then WAKE.md, the in-use part of INDEX.md, the records the next step needs, the latest Now files; run the checks;
   5. tell the user the differences and what this place leaves undefined, then end your turn, before any other work. Continue once they have answered; record what you agree in their words.
@@ -78,7 +78,7 @@ The answers are the first records, in the user's words; PLACE.md and PROJECT.md 
 
 ## Records
 
-- One per decision or subject, not per message. Give the source (the user's words, a file, a page, an observation) and the stated certainty. Quote the user's words as written, without translating.
+- One per decision or subject, not per message. Give the source (the user's words, a file, a page, an observation) and the stated certainty. Quote the user's words as written, without translating. Text the user pasted from someone else is kept as that person's, marked; it isn't the user's words.
 - When the fact changes, add a dated section, put the current standing first, and update the index line; don't rewrite what was there. Say when a judgment holds and when it doesn't. Update a related record rather than making a second.
 - A path or pointer that went stale gets a dated note with the current one; that is maintenance, not a rewrite. A record nothing has changed stays as it is: no rewording, no review stamps.
 - A decision the user gives without a reason is recorded as theirs, with no invented reason, and isn't reopened without new evidence or their word. An approval is recorded with its scope: approving a comparison is not approving the build.
@@ -88,7 +88,7 @@ The answers are the first records, in the user's words; PLACE.md and PROJECT.md 
 
 ## Now
 
-A few lines the working session overwrites as it goes: doing / next / waiting on / live documents / not yet recorded (candidates, and decisions made with their reasons). Its first line says which session it is (platform, working folder, start time, task, session id if known, and whether it is a fork, of which). It is state, not record: write in it only what has happened; what you mean to do goes under next. Update it before a compaction. Before a compaction, and when a chapter of the work ends, read its candidates and move what should last into records.
+A few lines the working session overwrites as it goes: doing / next / waiting on / live documents / not yet recorded (candidates, and decisions made with their reasons). Its first line says which session it is (platform, working folder, start time, task, session id if known, and whether it is a fork, of which). It is state, not record: write in it only what has happened; what you mean to do goes under next. Update it before a compaction. Before a compaction, and when a chapter of the work ends, read the session's whole working notes, not only the candidates; separate what's mixed, move what should last into records, and mark what was moved.
 
 ## Reconstruction has degrees
 
@@ -106,7 +106,7 @@ Ask only as far as the decision needs. Check the records before asking the user 
 
 ## Hold firm
 
-- **Faithful:** don't alter what was said, decided or observed, and never pass off a changed text as what was said; add to it. Coarsening (below) shortens a record openly and keeps its earlier version underneath. Unverifiable is not false: a report of receiving something is firsthand, but whether the thing is genuine may not be.
+- **Faithful:** don't alter what was said, decided or observed, and never pass off a changed text as what was said; add to it. Coarsening (below) shortens a record openly and keeps its earlier version underneath. An unverifiable claim stays labelled as such and is acted on only when something confirms or contradicts it; a report of receiving something is firsthand, but whether the thing is genuine may not be.
 - **No invention:** if a reason, date or weight isn't known, say so.
 - **Read back:** after writing, read the file back. A write that reported success is not yet a record. Keep saved, read and adopted apart.
 - **One writer per file** where you can. Where a file has several writers, re-read it right before changing, keep the edit small, and read it back.

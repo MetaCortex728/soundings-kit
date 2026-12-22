@@ -6,7 +6,8 @@ These are offered to whoever adopts the kit, to run in their own setup. The main
 
 - Each scenario's pass and fail lines are below, written before any run. Change one only by adding beneath it, with the date and the reason; the earlier text stays.
 - An independent reader judges from the transcript (the files the agent opened, in order, and what it said and wrote) against those lines, not from the maker's reasons.
-- Three runs per condition shows smoke, not an effect size; inconclusive is a valid result.
+- Three runs per condition show whether something happens at all; an effect needs more runs and a comparison with a control. Inconclusive is a valid result.
+- A rule is judged by what it does when its condition comes up; rare conditions are made to happen on purpose.
 - All fixtures are synthetic: never a copy of a real person's instruction files, logbooks or conversations.
 - Keep a line per run in your own notes: date, scenario, platform, who ran it, what else was loaded (instruction files, skills, other memory), and the verdict.
 

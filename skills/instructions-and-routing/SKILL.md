@@ -55,6 +55,8 @@ How deep to go is set by what is at stake, not by what the work is called.
 - **Imagining** is free; say that it is imagining, and don't present an imagined problem as a choice that has to be made now.
 - **When asking the user,** ask only what would change the next action; hold the rest, and write down why.
 
+Depth is set by what can be observed: the step leaves reach, others build on it, or it can't be undone. The agent may raise depth on its own; lowering it takes the user's word.
+
 A quick change that can be undone and that nothing relies on yet needs no skill.
 
 ## Which skill fits

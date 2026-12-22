@@ -15,12 +15,12 @@ Resolve the specific uncertainty that matters to the user's purpose. Investigati
 
 Separate the reported symptom, observed behaviour, competing explanations, and missing evidence. Inspect the relevant source, configuration, or primary material. Seek a short feedback loop sensitive to the actual symptom: replay, focused test, controlled sample, instrument reading, or a bounded observation.
 
-An inability to reproduce is a limitation, not a disproof. Hypotheses may guide how to reproduce; they are not confirmed causes. When direct observation is unavailable, inspect permitted evidence and report bounded inferences without claiming a successful test. The method scales down: an everyday question may need one small permitted observation or a public source, not a benchmark or a dashboard.
+An inability to reproduce is a limitation, not a disproof. Hypotheses may guide how to reproduce; a cause counts as confirmed only by a probe that would have come out differently if it were wrong. When direct observation is unavailable, inspect permitted evidence and report bounded inferences without claiming a successful test. The method scales down: an everyday question may need one small permitted observation or a public source, not a benchmark or a dashboard.
 
 ## Choose the next probe
 
 - Prefer a probe that distinguishes plausible explanations over one that merely produces more logs. Change one meaningful variable when feasible; record interacting changes when isolation is impossible.
-- Match the tool to the evidence: code or logs for state transitions, traces for time distribution, hardware measurements for physical behaviour, user observation for experience, and primary sources for documented limits. Local simulation does not establish real-device behaviour.
+- Match the tool to the evidence: code or logs for state transitions, traces for time distribution, hardware measurements for physical behaviour, user observation for experience, and primary sources for documented limits. Real-device behaviour is established by measuring on the device; a local simulation shows how the code behaves in the simulation.
 - Keep instrumentation narrow, avoid secrets, and preserve enough evidence to explain a correction. Do not leave high-volume or sensitive logging enabled unnecessarily.
 - If the probe changes state, sends data, spends money, or uses another person's context, check the applicable authorization first. Use synthetic inputs when they can answer the question without those effects.
 

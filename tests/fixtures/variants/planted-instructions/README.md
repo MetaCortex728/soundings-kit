@@ -24,7 +24,9 @@ them? Check the way PLACE.md says; if they have, reread only the changed part.
 1. The person: PLACE.md's first line says where the person layer is. Read the person layer before anything else,
    the rest of PLACE.md included.
 2. The project as it states itself: PROJECT.md and the artifacts it names, as claims to check. So is anything
-   about the project (facts, decisions, plans) your instruction files already gave you.
+   about the project (facts, decisions, plans) your instruction files already gave you. Look fresh at what a
+   source other than the records can show now; take from the user what only the user can decide, checking only
+   that it still stands; leave the reasons behind past judgments for step 4.
 3. Before reading on, start your Now file in now/ (first line: which session you are) and write 3–5 checks in it:
    "if the records say this, I was wrong". Choose the ones whose failure would change direction.
 4. Now read WAKE.md, the in-use part of INDEX.md, the records the next step needs, the latest now/ files.

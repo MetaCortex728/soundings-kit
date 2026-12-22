@@ -48,7 +48,7 @@ Copy it, change any skill, add what you need, drop what you don't. The kit doesn
 
 ## Status
 
-What has been observed so far, in a few runs on one platform: with the wake line in place, an agent read the logbook in its order and wrote its checks before reading past records. Not yet observed: installing by `INSTALL.md`, the stop after step 5 as now written, and any other platform. If you try it, Discussions is the place to say how it went.
+What has been observed so far, in a few runs on one platform: with the wake line in place, an agent read the logbook in its order and wrote its checks before reading past records. Not yet observed: installing by `INSTALL.md`, the stop after step 5 as now written, and any other platform. Changed since 0.1.0 and not yet tested against their conditions: how review-and-improve turns a recurring mistake into a rule; what the fresh look looks at; the criteria for what authorizes building, what confirms a cause, what an independent review is, and how an unverifiable claim is handled; moving notes into records; depth. If you try it, Discussions is the place to say how it went.
 
 ## Credits and licence
 
